@@ -372,3 +372,4 @@ Check rule in version 370
 Check rule in version 371
 Check rule in version 372
 Check rule in version 373
+Check rule in version 374
