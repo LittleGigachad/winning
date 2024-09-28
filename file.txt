@@ -365,3 +365,4 @@ Check rule in version 363
 Check rule in version 364
 Check rule in version 365
 Check rule in version 366
+Check rule in version 367
