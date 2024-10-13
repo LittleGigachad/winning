@@ -350,3 +350,4 @@ Check rule in version 348
 Check rule in version 349
 Check rule in version 350
 Check rule in version 351
+Check rule in version 352
