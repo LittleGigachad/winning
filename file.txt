@@ -347,3 +347,4 @@ Check rule in version 345
 Check rule in version 346
 Check rule in version 347
 Check rule in version 348
+Check rule in version 349
