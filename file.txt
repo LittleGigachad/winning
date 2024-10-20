@@ -343,3 +343,4 @@ Check rule in version 341
 Check rule in version 342
 Check rule in version 343
 Check rule in version 344
+Check rule in version 345
