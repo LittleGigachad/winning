@@ -338,3 +338,4 @@ Check rule in version 336
 Check rule in version 337
 Check rule in version 338
 Check rule in version 339
+Check rule in version 340
