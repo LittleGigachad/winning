@@ -320,3 +320,4 @@ Check rule in version 318
 Check rule in version 319
 Check rule in version 320
 Check rule in version 321
+Check rule in version 322
