@@ -318,3 +318,4 @@ Check rule in version 316
 Check rule in version 317
 Check rule in version 318
 Check rule in version 319
+Check rule in version 320
