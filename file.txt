@@ -306,3 +306,4 @@ Check rule in version 304
 Check rule in version 305
 Check rule in version 306
 Check rule in version 307
+Check rule in version 308
