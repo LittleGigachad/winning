@@ -296,3 +296,4 @@ Check rule in version 294
 Check rule in version 295
 Check rule in version 296
 Check rule in version 297
+Check rule in version 298
