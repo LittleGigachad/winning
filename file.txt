@@ -290,3 +290,4 @@ Check rule in version 288
 Check rule in version 289
 Check rule in version 290
 Check rule in version 291
+Check rule in version 292
