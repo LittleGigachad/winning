@@ -276,3 +276,4 @@ Check rule in version 274
 Check rule in version 275
 Check rule in version 276
 Check rule in version 277
+Check rule in version 278
