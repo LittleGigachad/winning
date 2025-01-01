@@ -270,3 +270,4 @@ Check rule in version 268
 Check rule in version 269
 Check rule in version 270
 Check rule in version 271
+Check rule in version 272
