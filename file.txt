@@ -264,3 +264,4 @@ Check rule in version 262
 Check rule in version 263
 Check rule in version 264
 Check rule in version 265
+Check rule in version 266
