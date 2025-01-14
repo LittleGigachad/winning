@@ -257,3 +257,4 @@ Check rule in version 255
 Check rule in version 256
 Check rule in version 257
 Check rule in version 258
+Check rule in version 259
