@@ -253,3 +253,4 @@ Check rule in version 251
 Check rule in version 252
 Check rule in version 253
 Check rule in version 254
+Check rule in version 255
