@@ -246,3 +246,4 @@ Check rule in version 244
 Check rule in version 245
 Check rule in version 246
 Check rule in version 247
+Check rule in version 248
