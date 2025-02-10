@@ -230,3 +230,4 @@ Check rule in version 228
 Check rule in version 229
 Check rule in version 230
 Check rule in version 231
+Check rule in version 232
