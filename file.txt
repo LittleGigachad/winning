@@ -218,3 +218,4 @@ Check rule in version 216
 Check rule in version 217
 Check rule in version 218
 Check rule in version 219
+Check rule in version 220
