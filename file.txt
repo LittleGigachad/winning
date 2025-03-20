@@ -192,3 +192,4 @@ Check rule in version 190
 Check rule in version 191
 Check rule in version 192
 Check rule in version 193
+Check rule in version 194
