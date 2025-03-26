@@ -186,3 +186,4 @@ Check rule in version 184
 Check rule in version 185
 Check rule in version 186
 Check rule in version 187
+Check rule in version 188
