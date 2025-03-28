@@ -184,3 +184,4 @@ Check rule in version 182
 Check rule in version 183
 Check rule in version 184
 Check rule in version 185
+Check rule in version 186
