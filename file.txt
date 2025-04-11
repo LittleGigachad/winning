@@ -170,3 +170,4 @@ Check rule in version 168
 Check rule in version 169
 Check rule in version 170
 Check rule in version 171
+Check rule in version 172
