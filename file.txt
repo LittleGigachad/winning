@@ -154,3 +154,4 @@ Check rule in version 152
 Check rule in version 153
 Check rule in version 154
 Check rule in version 155
+Check rule in version 156
