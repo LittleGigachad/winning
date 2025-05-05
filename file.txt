@@ -146,3 +146,4 @@ Check rule in version 144
 Check rule in version 145
 Check rule in version 146
 Check rule in version 147
+Check rule in version 148
