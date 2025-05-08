@@ -143,3 +143,4 @@ Check rule in version 141
 Check rule in version 142
 Check rule in version 143
 Check rule in version 144
+Check rule in version 145
