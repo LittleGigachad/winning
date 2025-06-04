@@ -116,3 +116,4 @@ Check rule in version 114
 Check rule in version 115
 Check rule in version 116
 Check rule in version 117
+Check rule in version 118
