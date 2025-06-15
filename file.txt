@@ -105,3 +105,4 @@ Check rule in version 103
 Check rule in version 104
 Check rule in version 105
 Check rule in version 106
+Check rule in version 107
