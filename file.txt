@@ -100,3 +100,4 @@ Check rule in version 98
 Check rule in version 99
 Check rule in version 100
 Check rule in version 101
+Check rule in version 102
