@@ -98,3 +98,4 @@ Check rule in version 96
 Check rule in version 97
 Check rule in version 98
 Check rule in version 99
+Check rule in version 100
