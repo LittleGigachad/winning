@@ -94,3 +94,4 @@ Check rule in version 92
 Check rule in version 93
 Check rule in version 94
 Check rule in version 95
+Check rule in version 96
