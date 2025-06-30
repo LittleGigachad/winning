@@ -90,3 +90,4 @@ Check rule in version 88
 Check rule in version 89
 Check rule in version 90
 Check rule in version 91
+Check rule in version 92
