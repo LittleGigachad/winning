@@ -88,3 +88,4 @@ Check rule in version 86
 Check rule in version 87
 Check rule in version 88
 Check rule in version 89
+Check rule in version 90
