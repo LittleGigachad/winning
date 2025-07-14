@@ -76,3 +76,4 @@ Check rule in version 74
 Check rule in version 75
 Check rule in version 76
 Check rule in version 77
+Check rule in version 78
