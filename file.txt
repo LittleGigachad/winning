@@ -72,3 +72,4 @@ Check rule in version 70
 Check rule in version 71
 Check rule in version 72
 Check rule in version 73
+Check rule in version 74
