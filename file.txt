@@ -67,3 +67,4 @@ Check rule in version 65
 Check rule in version 66
 Check rule in version 67
 Check rule in version 68
+Check rule in version 69
