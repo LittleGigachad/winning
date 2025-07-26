@@ -64,3 +64,4 @@ Check rule in version 62
 Check rule in version 63
 Check rule in version 64
 Check rule in version 65
+Check rule in version 66
