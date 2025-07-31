@@ -59,3 +59,4 @@ Check rule in version 57
 Check rule in version 58
 Check rule in version 59
 Check rule in version 60
+Check rule in version 61
