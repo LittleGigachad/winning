@@ -56,3 +56,4 @@ Check rule in version 54
 Check rule in version 55
 Check rule in version 56
 Check rule in version 57
+Check rule in version 58
