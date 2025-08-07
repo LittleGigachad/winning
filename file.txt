@@ -52,3 +52,4 @@ Check rule in version 50
 Check rule in version 51
 Check rule in version 52
 Check rule in version 53
+Check rule in version 54
