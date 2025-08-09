@@ -50,3 +50,4 @@ Check rule in version 48
 Check rule in version 49
 Check rule in version 50
 Check rule in version 51
+Check rule in version 52
