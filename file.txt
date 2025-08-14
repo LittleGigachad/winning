@@ -45,3 +45,4 @@ Check rule in version 43
 Check rule in version 44
 Check rule in version 45
 Check rule in version 46
+Check rule in version 47
