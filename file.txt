@@ -34,3 +34,4 @@ Check rule in version 32
 Check rule in version 33
 Check rule in version 34
 Check rule in version 35
+Check rule in version 36
