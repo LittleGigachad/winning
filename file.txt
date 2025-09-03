@@ -25,3 +25,4 @@ Check rule in version 23
 Check rule in version 24
 Check rule in version 25
 Check rule in version 26
+Check rule in version 27
