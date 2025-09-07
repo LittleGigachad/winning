@@ -21,3 +21,4 @@ Check rule in version 19
 Check rule in version 20
 Check rule in version 21
 Check rule in version 22
+Check rule in version 23
