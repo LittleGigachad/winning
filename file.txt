@@ -19,3 +19,4 @@ Check rule in version 17
 Check rule in version 18
 Check rule in version 19
 Check rule in version 20
+Check rule in version 21
