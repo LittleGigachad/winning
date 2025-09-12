@@ -16,3 +16,4 @@ Check rule in version 14
 Check rule in version 15
 Check rule in version 16
 Check rule in version 17
+Check rule in version 18
