@@ -10,3 +10,4 @@ Check rule in version 8
 Check rule in version 9
 Check rule in version 10
 Check rule in version 11
+Check rule in version 12
