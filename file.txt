@@ -8,3 +8,4 @@ Check rule in version 6
 Check rule in version 7
 Check rule in version 8
 Check rule in version 9
+Check rule in version 10
