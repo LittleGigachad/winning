@@ -5,3 +5,4 @@ Check rule in version 3
 Check rule in version 4
 Check rule in version 5
 Check rule in version 6
+Check rule in version 7
