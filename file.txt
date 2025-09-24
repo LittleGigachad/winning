@@ -4,3 +4,4 @@ Check rule in version 2
 Check rule in version 3
 Check rule in version 4
 Check rule in version 5
+Check rule in version 6
